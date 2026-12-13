@@ -48,7 +48,8 @@
       $('#gal-main').setAttribute('src', p.img);
       $('[data-p-name]').textContent = p.name;
       $('[data-p-price]').innerHTML = '<span class="now">' + money(p.price) + '</span>' + (onSale ? '<span class="old">' + money(p.regular) + '</span>' : '');
-      $('[data-p-desc]').innerHTML = p.desc ? p.desc : ('<p>' + p.name + ' — منتج أصلي متوفر في المتجر.</p>');
+      $('[data-p-desc]').innerHTML = p.desc || '';
+      var d2 = $('[data-p-desc2]'); if (d2) d2.innerHTML = p.desc || '';
       $('[data-p-cat]').textContent = (p.cats && p.cats[0] ? p.cats[0].name : 'منتجات');
       $('[data-p-brand]').textContent = p.brand || '—';
       $('[data-p-sku]').textContent = 'SKU: ' + (p.id || '').toString().slice(0, 8);

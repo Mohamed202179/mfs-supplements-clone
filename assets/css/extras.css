@@ -16,3 +16,24 @@
   .foot-grid{grid-template-columns:1fr 1fr}
   .wa-float{width:46px;height:46px;left:12px;bottom:12px}
 }
+/* hover / focus / active states (parity with the source) */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.card__title a:hover{color:var(--primary)}
+.card:active .card__media img{transform:scale(.99)}
+.btn:active{transform:translateY(1px)}
+.hdr-nav__menu a:active::before,.hdr-nav__menu a:focus-visible::before{opacity:1}
+.tool:active .tool__icon{background:var(--deep)}
+.side-rail__list a:focus-visible{background:var(--tint)}
+.mega__item:active{background:var(--tint)}
+.pagination a:hover,.pagination a:focus-visible{border-color:var(--primary);color:var(--primary)}
+.side-menu a:active{background:var(--tint)}
+.hero__arrow:active{transform:translateY(-50%) scale(.94)}
+.hero__dot:hover{background:rgba(255,255,255,.85)}
+.wa-float:active{transform:scale(.96)}
+.mega__banners{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:0 0 20px}
+.mega__banner{position:relative;border-radius:var(--r);overflow:hidden;background:linear-gradient(135deg,#1c1b6e,#090820);color:#fff;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;transition:transform .3s var(--ease-out)}
+.mega__banner:hover{transform:translateY(-2px)}
+.mega__banner strong{font-size:15px;font-weight:700;display:block;margin-bottom:4px}
+.mega__banner span{font-size:12.5px;opacity:.85}
+.mega__banner img{width:78px;height:78px;object-fit:contain}
+@media (max-width:768px){.mega__banners{grid-template-columns:1fr}}
