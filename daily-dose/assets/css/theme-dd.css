@@ -1,0 +1,27 @@
+/* Daily Dose theme layer — tokens only. Swap this file to rebrand. */
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("../fonts/plex-300.woff2") format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("../fonts/plex-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("../fonts/plex-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("../fonts/plex-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("../fonts/plex-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{
+  --primary:#3532C7; --deep:#090820; --accent:#7E8CFF; --tint:#F5F6FF;
+  --ink:#0E1024; --text:#3A3D5C; --muted:#6D7191; --light:#F2F3FB;
+  --border:#E7E8F6; --dark:#090820; --label-ink:#090820; --foot-muted:#A9AEE0;
+  --font:"IBM Plex Sans Arabic","Manrope",Arial,Helvetica,sans-serif;
+  --font-display:"IBM Plex Sans Arabic",Arial,sans-serif;
+  --r-xs:10px; --r-sm:12px; --r:16px; --r-md:16px;
+}
+.marquee{background:linear-gradient(90deg,var(--primary),var(--accent));color:#fff}
+.marquee__item{color:#fff;font-family:var(--font-display);font-weight:700;letter-spacing:0}
+.label{background:var(--accent);color:var(--deep)}
+.cat::before{background:linear-gradient(rgba(53,50,199,.92) 0%,rgba(53,50,199,.6) 38%,rgba(53,50,199,.08) 76%,rgba(53,50,199,.02) 100%)}
+.cat__name{color:var(--primary)}
+.hdr-nav__menu a::before,.tool__icon,.hdr-search__btn,.side-rail__title{background:var(--primary)}
+.tool:hover .tool__icon{background:var(--accent);color:var(--deep)}
+.btn-cats{background:var(--accent);color:var(--deep)}
+.foot-features{border-radius:28px 28px 0 0}
+.price{color:var(--primary)}
+.card__add{background:var(--deep)}
+.card__add:hover{background:var(--primary)}
+.hero__dot.is-active{background:var(--accent)}
