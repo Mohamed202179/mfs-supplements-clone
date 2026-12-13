@@ -44,3 +44,20 @@
 .dd-promo img{width:130px;height:130px;object-fit:contain;filter:drop-shadow(0 14px 24px rgba(0,0,0,.45))}
 .dd-promo--accent{background:linear-gradient(135deg,#3532C7 0%,#5b58e0 100%)}
 @media (max-width:1024px){.dd-slide{grid-template-columns:1fr;padding:26px;gap:10px}.dd-slide h2{font-size:26px}.dd-slide p{font-size:13px;margin-bottom:14px}.dd-slide__art img{max-height:150px}.dd-promo{padding:18px;min-height:120px}.dd-promo img{width:86px;height:86px}.dd-promo h3{font-size:16px}}
+
+/* --- DD hero on phones: let the composed slide size to its content --- */
+@media (max-width:768px){
+  .hero__slide{aspect-ratio:auto;height:auto}
+  .dd-slide{grid-template-columns:1fr;padding:20px 18px 18px;gap:12px}
+  .dd-slide__eyebrow{font-size:11px;padding:5px 11px;margin-bottom:10px}
+  .dd-slide h2{font-size:21px;line-height:1.3;margin:0 0 8px}
+  .dd-slide p{font-size:12.5px;line-height:1.75;margin:0 0 14px}
+  .dd-slide__cta{height:38px;padding:0 18px;font-size:12.5px}
+  .dd-slide__art{order:-1;gap:6px}
+  .dd-slide__art img{width:44%;max-height:104px}
+  .dd-slide__art img+img{width:30%;transform:none}
+  .hero__dots{position:static;margin:10px 0 0;justify-content:center}
+  .hero__arrow{width:34px;height:34px}
+  .hero__arrow svg{width:15px;height:15px}
+  .marquee__item{font-size:15px}
+}
