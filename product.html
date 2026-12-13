@@ -107,19 +107,18 @@
   <!-- mobile -->
   <div class="hdr-mobile">
     <div class="hdr-mobile__inner">
+      <button class="hdr-mobile__btn" type="button" data-open="menu-drawer" aria-label="القائمة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <button class="hdr-mobile__cart" type="button" data-open="cart-drawer" aria-label="سلة التسوق">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="js-cart-subtotal">0.00 EGP</span>
+      </button>
+      <form class="hdr-mobile__search js-search-form" role="search">
+        <input type="search" name="s" placeholder="ابحث عن واي بروتين" aria-label="بحث">
+        <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+      </form>
       <a class="hdr-mobile__logo" href="index.html"><img src="assets/img/logo-white.webp" alt="MF Supplements"></a>
-      <div class="hdr-mobile__actions">
-        <button class="hdr-mobile__btn" type="button" data-open="search-overlay" aria-label="بحث">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        </button>
-        <button class="hdr-mobile__btn" type="button" data-open="cart-drawer" aria-label="سلة التسوق">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
-          <span class="tool__count js-cart-count">0</span>
-        </button>
-        <button class="hdr-mobile__btn" type="button" data-open="menu-drawer" aria-label="القائمة">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        </button>
-      </div>
     </div>
   </div>
 </header>

@@ -211,15 +211,16 @@
 @media (max-width:1024px){
   .cats{grid-template-columns:repeat(4,1fr);gap:12px}
   .rail{grid-auto-columns:calc((100% - 20px)/2)}
-  .promo-grid{grid-template-columns:1fr;gap:12px}
+  .promo-grid{grid-template-columns:33.5% 1fr;gap:12px}
   .brands{grid-template-columns:repeat(4,1fr)}
   .branch-row{grid-template-columns:repeat(2,1fr)}
   .foot-grid{grid-template-columns:1fr 1fr;gap:26px}
   .foot-features__row{grid-template-columns:repeat(2,1fr)}
   .rail-nav{display:none}
   .section-head h2{font-size:20px}
-  .marquee__item{font-size:38px;line-height:38px}
-  .marquee{height:60px;margin:14px 0}
+  .marquee__item{font-size:28px;line-height:28px}
+  .marquee{height:44px;margin:12px 0}
+  .hero{margin-top:12px}
 }
 @media (max-width:600px){
   .cats{grid-template-columns:repeat(3,1fr)}
